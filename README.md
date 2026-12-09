@@ -1,5 +1,7 @@
 # Spherical Triangle Excess Lab
 
+Set **Sphere radius** to compare the unit-sphere area with the physical area, which grows with radius squared. The vertex angles are unchanged.
+
 Move three vertices on a unit sphere and compare side arcs, interior angles, and spherical excess.
 
 [Open the browser app](https://surfingcoder.com/apps/spherical-triangle-excess-lab/)
